@@ -1,9 +1,8 @@
 import turtle
 import math
+from config import sin_a
 
-sin_a = 0.5
-
-cos_a = math.sqrt(1 - sin_a ** 2)
+cos_a = math.sqrt(1 - sit_a ** 2)
 
 t = turtle.Turtle()
 t.speed(5)
